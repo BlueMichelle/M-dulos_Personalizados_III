@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_mi_modulo_modelo_de_ejemplo,mi_modulo.modelo_de_ejemplo,model_modelo_de_ejemplo,,0,0,0,0
+access_mi_modulo_modelo_de_ejemplo_officer,mi_modulo.modelo_de_ejemplo.officer,model_modelo_de_ejemplo,mi_modulo.group_mi_modulo_officer,1,1,0,0
+access_mi_modulo_modelo_de_ejemplo_manager,mi_modulo.modelo_de_ejemplo.manager,model_modelo_de_ejemplo,mi_modulo.group_mi_modulo_manager,1,1,1,1
