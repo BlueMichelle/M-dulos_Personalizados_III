@@ -53,12 +53,6 @@ Estructura: nivel 0 (root) → nivel 2 (acción obligatoria).
    - Vista Lista: edita registros desde el final (editable="bottom")
    - Vista Formulario: observa el encabezado y la organización con `separator`/`group`
 
-## Capturas y vídeo (entrega)
-
-- Captura: desde Ejemplos → Registros, toma una captura de la vista lista y del formulario.
-- Vídeo: graba un recorrido (crear un registro desde la lista, abrir en formulario, explicar estructura).
-  - En Ubuntu puedes usar la grabación integrada o herramientas como OBS.
-
 ## Subida a GitHub
 
 Opción A: Subir todo el proyecto (recomendado si es tu entorno de trabajo completo)
